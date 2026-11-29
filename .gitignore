@@ -1,0 +1,20 @@
+# Python
+.venv/
+*.pyc
+__pycache__/
+
+# MLflow local tracking & artifacts
+mlartifacts/
+mlruns/
+
+# Large models & data
+data/
+*.pkl
+*.h5
+*.parquet
+
+# Personal documents / certificates
+*.pdf
+
+# Other
+.DS_Store
